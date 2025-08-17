@@ -1,0 +1,40 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --radius: 1.25rem;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+}
+
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-2xl px-5 py-3 font-medium ring-1 ring-ring/20 hover:ring-ring/40 transition-shadow shadow-soft;
+}
+
+.btn-primary { @apply bg-primary text-foreground; }
+.btn-accent  { @apply bg-accent text-background; }
+.btn-ghost   { @apply bg-card text-foreground; }
+
+.card {
+  @apply rounded-2xl bg-card/80 ring-1 ring-ring/10 backdrop-blur-md;
+}
+
+.section {
+  @apply py-16 sm:py-20;
+}
+
+.lead {
+  @apply text-lg text-foreground/80;
+}
